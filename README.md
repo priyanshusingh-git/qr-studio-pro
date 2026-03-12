@@ -20,28 +20,6 @@ A professional-grade, privacy-focused QR code generator and scanner. Built with 
 - **QR Core**: [qr-code-styling](https://github.com/kozakdenys/qr-code-styling)
 - **Scanner Core**: [html5-qrcode](https://github.com/mebjas/html5-qrcode)
 
-## Setup & Development
-
-To get the project running locally:
-
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-2. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
-
-3. **Build for production**:
-   ```bash
-   npm run build
-   ```
-
-## Deployment
-
-This project is optimized for **Vercel**. Simply connect your GitHub repository to Vercel and it will auto-detect the Vite build settings.
 
 ## License
 
